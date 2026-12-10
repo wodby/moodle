@@ -3,7 +3,7 @@
 BASE_IMAGE_REPOSITORY := wodby/php
 BASE_IMAGE_VERSION_SUFFIX :=
 
-BASE_IMAGE_DIGEST_8.4 := sha256:cdce134517215b1bcd39b9bf4315d6badd11cdebaa48bf9a538a622875f01acf
+BASE_IMAGE_DIGEST_8.4 := sha256:7439625f63e4fcd84bc109ec86b6051c53889d8c68fe3b689b6dad2df2e72db4
 BASE_IMAGE_DIGEST_8.4-r22 := sha256:355767985bc284e0a72eb9195407f60c1e62ee51dcab0da1ad23a143bf9d62fb
 
 # The Nginx variant's base, refreshed with the base image pins.
